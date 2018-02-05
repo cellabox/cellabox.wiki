@@ -1,6 +1,6 @@
 This module measures the Volatile Organic Compounds (VOC), temperature, humidity and the barometric pressure.
 
-* ID = 1
+* Hardware ID = 1
 * VOC = [Sensirion SGPC3](https://github.com/cellabox/cellabox/blob/master/hw/datasheets/Sensirion_Gas_Sensors_SGPC3_Preliminary_Datasheet.pdf)
 * Temperature & humidity = [Sensirion SHTC1](https://github.com/cellabox/cellabox/blob/master/hw/datasheets/Sensirion_Humidity_Sensors_SHTC1_Datasheet_V4.pdf)
 * Pressure = [ST LPS22HB](https://github.com/cellabox/cellabox/blob/master/hw/datasheets/ST_BarometricPressure_Sensor_LPS22HB_Datasheet.pdf)
