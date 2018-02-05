@@ -1,1 +1,1 @@
-(c) 2018, Cellabox, info@cellabox.com
+(c) 2018 Cellabox, info@cellabox.com
