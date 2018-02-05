@@ -2,7 +2,7 @@
 This is the Cellabox Wiki for **Open Source Air Quality Sensor Modules**.
 
 Find information about all the sensor modules:
-* Details about HW and FW.
+* HW and FW details.
 * List of TODOs for FW and HW.
 * DO NOT list issues in the Wiki. Track issues [here](https://github.com/cellabox/cellabox/issues)
 
