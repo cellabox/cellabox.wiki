@@ -7,3 +7,6 @@
 * Schematic = [click here](https://github.com/cellabox/cellabox/tree/master/hw/kicad/id%3D1_iaq)
 
 # FW details
+
+# TODO
+
