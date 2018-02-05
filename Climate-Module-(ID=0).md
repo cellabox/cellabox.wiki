@@ -1,5 +1,3 @@
-The Climate Module measures **temperature **and **humidity**.
-
 # HW details
 * Hardware ID = 0
 * Sensors = [Sensirion SHTC1 (temperature, humidity)](https://github.com/cellabox/cellabox/blob/master/hw/datasheets/Sensirion_Humidity_Sensors_SHTC1_Datasheet_V4.pdf)
@@ -9,3 +7,4 @@ The Climate Module measures **temperature **and **humidity**.
 # FW details
 
 # TODO
+* Implementation of unit EEPROM (article information, serial number, etc.)
