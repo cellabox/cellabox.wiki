@@ -8,5 +8,4 @@
 
 # FW details
 
-# TODO
 
