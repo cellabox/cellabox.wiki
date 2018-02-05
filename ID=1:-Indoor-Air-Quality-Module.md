@@ -1,5 +1,7 @@
-## Overview
-* Hardware ID = 1
+## Module ID
+* ID = 1
+
+## Sensors
 * Volatile Organic Compounds (VOC) = [Sensirion SGPC3](https://github.com/cellabox/cellabox/blob/master/hw/datasheets/Sensirion_Gas_Sensors_SGPC3_Preliminary_Datasheet.pdf)
 * Temperature & humidity = [Sensirion SHTC1](https://github.com/cellabox/cellabox/blob/master/hw/datasheets/Sensirion_Humidity_Sensors_SHTC1_Datasheet_V4.pdf)
 * Barometric pressure = [ST LPS22HB](https://github.com/cellabox/cellabox/blob/master/hw/datasheets/ST_BarometricPressure_Sensor_LPS22HB_Datasheet.pdf)
