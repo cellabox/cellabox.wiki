@@ -9,19 +9,33 @@ nRF internal reference = 0.6V
 * Acquisition time = 40usec (due to high source impedance)
 
 ## AIN1: O3
-Output air quality sensor: O3
-Input channel = AIN1
-Resolution = 12 bit
-Input voltage range = 0…2.5V used (Vref LMP91000 = 2.5V)
-SAADC gain = 1/4 (2.5V*1/4=0.62V)
-Acquisition time = 3usec (due to low source impedance)
+* Output air quality sensor: O3
+* Input channel = AIN1
+* Resolution = 12 bit
+* Input voltage range = 0…2.5V used (Vref LMP91000 = 2.5V)
+* SAADC gain = 1/4 (2.5V*1/4=0.62V)
+* Acquisition time = 3usec (due to low source impedance)
 
 ## AIN4: NO2
-Output air quality sensor: NO2
+* Output air quality sensor: NO2
+* Input channel = AIN4
+* Resolution = 12 bit
+* Input voltage range = 0…2.5V used (Vref LMP91000 = 2.5V)
+* SAADC gain = 1/4 (2.5V*1/4=0.62V)
+* Acquisition time = 3usec (due to low source impedance)
+
+## AIN5: SO2
+* Output air quality sensor: SO2
+* Input channel = AIN4
+* Resolution = 12 bit
+* Input voltage range = 0…2.5V used (Vref LMP91000 = 2.5V)
+* SAADC gain = 1/4 (2.5V*1/4=0.62V)
+* Acquisition time = 3usec (due to low source impedance)
+
+## AIN6: CO
+Output air quality sensor: CO
 Input channel = AIN4
 Resolution = 12 bit
 Input voltage range = 0…2.5V used (Vref LMP91000 = 2.5V)
 SAADC gain = 1/4 (2.5V*1/4=0.62V)
 Acquisition time = 3usec (due to low source impedance)
-
-
