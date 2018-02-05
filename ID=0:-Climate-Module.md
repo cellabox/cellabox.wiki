@@ -1,4 +1,11 @@
+## Overview
 * Hardware ID = 0
 * Temperature & humidity = [Sensirion SHTC1](https://github.com/cellabox/cellabox/blob/master/hw/datasheets/Sensirion_Humidity_Sensors_SHTC1_Datasheet_V4.pdf)
-* Power = 3 x Li-Fe AA batteries (2.9Ah, 1.5V), Vsupply=1.8V
+
+## Hardware
+* Power = 3 x Li-Fe AA batteries (2.9Ah, 1.5V)
+* Vsupply = 1.8V
 * Schematic = [click here](https://github.com/cellabox/cellabox/tree/master/hw/kicad/id%3D0_climate)
+
+## Firmware
+* [Resource keyword for cloud](https://github.com/cellabox/cellabox/wiki/FW:-cloud-resource-key-word)
