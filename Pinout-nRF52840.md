@@ -20,8 +20,8 @@
 | P0.29	        | AIN5 SO2
 | P0.30	        | AIN6 CO
 | P0.31	        | AIN7 H2S (reserved)
-| P1.12	        | O3 enable
-| P1.13	        | NO2 enable
-| P1.14	        | SO2 enable
-| P1.15	        | CO enable
-| P1.11	        | H2S enable (reserved)
+| P1.12	        | O3 enable (LMP91000)
+| P1.13	        | NO2 enable (LMP91000)
+| P1.14	        | SO2 enable (LMP91000)
+| P1.15	        | CO enable (LMP91000)
+| P1.11	        | H2S enable (LMP91000) (reserved)
