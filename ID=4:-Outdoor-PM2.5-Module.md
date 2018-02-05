@@ -13,3 +13,4 @@
 
 ## Firmware
 * [Resource keyword for cloud](https://github.com/cellabox/cellabox/wiki/FW:-cloud-resource-key-word)
+* [ADC settings (battery voltage)](https://github.com/cellabox/cellabox/wiki/FW:-ADC-settings)
