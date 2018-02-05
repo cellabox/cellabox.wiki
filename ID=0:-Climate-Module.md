@@ -1,5 +1,6 @@
-## Overview
-* Hardware ID = 0
+## Module ID
+* ID = 0
+
 * Temperature & humidity = [Sensirion SHTC1](https://github.com/cellabox/cellabox/blob/master/hw/datasheets/Sensirion_Humidity_Sensors_SHTC1_Datasheet_V4.pdf)
 
 ## Hardware
