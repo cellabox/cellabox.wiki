@@ -14,7 +14,9 @@
 | P1.05	        | Module configuration ID pin 3, nRF-internal pull-down
 | P1.06	        | Module configuration ID pin 4, nRF-internal pull-down
 | P1.07	        | Module configuration ID pin 5, nRF-internal pull-down
-| P0.02	        | AIN0 battery/power voltage
+| P1.09	        | Power good (high if Vbat is ok)
+| P1.10	        | Vbat measurement enable
+| P0.02	        | AIN0 battery/power voltage (Vbat)
 | P0.03	        | AIN1 O3
 | P0.28	        | AIN4 NO2
 | P0.29	        | AIN5 SO2
