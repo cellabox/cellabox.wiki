@@ -12,7 +12,7 @@
 ## Hardware
 * Power = 3 x Li-Fe AA batteries (2.9Ah, 1.5V)
 * Vsupply=2.7V
-* Schematic = [click here](https://github.com/cellabox/cellabox/tree/master/hw/kicad/id%3D2_oaq)
+* Schematic = [click here](https://github.com/cellabox/cellabox/blob/master/hw/kicad/id%3D2_oaq/cellabox_oaq_schematic_id%3D2_rev%3Da.pdf)
 
 ## Firmware
 * [Resource keyword for cloud](https://github.com/cellabox/cellabox/wiki/FW:-cloud-resource-key-word)
