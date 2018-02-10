@@ -2,8 +2,8 @@
 | ------------- |:---------|
 | P0.00	        | RTC XL1
 | P0.01	        | RTC XL2
-| P0.13	        | LED green
-| P0.14	        | LED red
+| P0.13	        | LED green (blinks when establishing THREAD connection)
+| P0.14	        | LED red (blinks when error occurred)
 | P0.06	        | UART serial interface TXD
 | P0.07	        | UART serial interface RXD
 | P0.26	        | SDA (I2C)
